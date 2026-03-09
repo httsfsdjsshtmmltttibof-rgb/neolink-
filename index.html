@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO and Open Graph Meta Tags -->
+    <title>NeoLinks Website | Smart and modern link management</title>
+    <meta name="description" content="Brendingizni kuchaytiring va auditoriyangizni oson boshqaring.">
+    <meta property="og:title" content="NeoLinks Website | Smart Link Management">
+    <meta property="og:description"
+        content="NeoLinks yordamida sahifangizni professional dizayn bilan bezang va auditoriyangizni o'stiring!">
+    <meta property="og:image" content="https://i.postimg.cc/JnG8FyHq/photo-2026-03-02-20-57-17.jpg">
+    <!-- Adjust URL when deployed -->
+    <meta property="og:url" content="https://neolinks.com">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css?v=10">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <img src="logo.png" alt="NeoLinks" class="brand-logo"
+                    onerror="this.onerror=null; this.style.display='none'; this.nextElementSibling.style.display='inline';">
+                <span style="display:none;">Neo<span>Links</span></span>
+            </a>
+            <div class="menu-overlay" id="menuOverlay">
+                <div class="nav-links">
+                    <a href="#about">Biz haqimizda</a>
+                    <a href="#features">Imkoniyatlar</a>
+                    <a href="#pricing">Narxlar</a>
+                    <a href="#nfc">NFC karta</a>
+                    <a href="#contact">Aloqa</a>
+                </div>
+                <div class="lang-switcher">
+                    <a href="#" class="lang-btn" data-lang="uz" title="O'zbekcha"><img
+                            src="https://flagcdn.com/w20/uz.png" alt="UZ"> UZ</a>
+                    <a href="#" class="lang-btn" data-lang="en" title="English"><img
+                            src="https://flagcdn.com/w20/gb.png" alt="EN"> EN</a>
+                    <a href="#" class="lang-btn" data-lang="ru" title="Русский"><img
+                            src="https://flagcdn.com/w20/ru.png" alt="RU"> RU</a>
+                </div>
+            </div>
+            <div class="nav-nfc">
+                <a href="#nfc" class="btn-nfc">
+                    <i class="fas fa-id-card"></i> NFC Karta
+                </a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <header class="hero reveal">
+        <div class="hero-bg-glow glow-1"></div>
+        <div class="hero-bg-glow glow-2"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Barcha havolalaringizni bitta sahifada <span>jamlang.</span></h1>
+                <p class="hero-subtitle">Brendingizni kuchaytiring va auditoriyangizni oson boshqaring.</p>
+
+            </div>
+            <div class="hero-visual">
+                <!-- Phone mockup has been removed as per user request -->
+            </div>
+    </header>
+
+    <!-- 2. About Section -->
+    <section id="about" class="about reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2>Sizning butun raqamli olamingiz bir joyda</h2>
+                <p>Birgina sahifa orqali barcha platformalaringizni boshqaring. NeoLinks sizning kontentingizni
+                    tartibli, chiroyli va e’tibor tortadigan tarzda taqdim etadi — natijada odamlar sizni oson topadi va
+                    kuzatishni boshlaydi.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="fas fa-layer-group"></i></div>
+                    <h3>Oson Tashkillashtirish</h3>
+                    <p>Barcha muhim havolalaringizni bitta joyga jamlang, bu orqali auditoriyangiz sizning ishlaringizni
+                        har qachongidan ko'ra osonroq topishi mumkin.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Professional Ko'rinish</h3>
+                    <p>Boshqalardan ajralib turuvchi va sizning o'ziga xos brendingizga to'liq mos keladigan yuqori
+                        darajadagi raqamli ko'rinishni yarating.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Ishonchli Ko'rinish</h3>
+                    <p>NeoLinks yordamida sahifangizni professional dizayn bilan bezang va auditoriyangizga ishonchli
+                        ko‘rinish yarating. Har bir havola sizning brendingizni yanada kuchli ko‘rsatadi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Features Section -->
+    <section id="features" class="features bg-darker reveal">
+        <div class="container">
+            <div class="features-layout">
+                <div class="features-text">
+                    <h2>Onlaynda muvaffaqiyatga erishish uchun barchasi</h2>
+                    <p>Sizning auditoriyangiz bilan aloqani mustahkamlash va faoliyatingizni soddalashtirish uchun
+                        mo'ljallangan kuchli vositalar.</p>
+
+                    <ul class="feature-list">
+                        <li>
+                            <div class="feature-icon"><i class="fas fa-infinity"></i></div>
+                            <div class="feature-details">
+                                <h4>Cheksiz Linklar</h4>
+                                <p>Cheklovlarsiz o'zingiz istagancha linklarni qo'shing.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="feature-icon"><i class="fas fa-palette"></i></div>
+                            <div class="feature-details">
+                                <h4>Maxsus Brending</h4>
+                                <p>Profilingizni chiroyli mavzular, ranglar va zamonaviy shriftlar bilan moslashtiring.
+                                </p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+                            <div class="feature-details">
+                                <h4>Chuqur Analitika</h4>
+                                <p>Sahifangizga kim kirayotgani va qaysi linklar bosilayotgani haqida to'liq ma'lumot
+                                    oling.</p>
+                            </div>
+                        </li>
+                    </ul>
+                    <a href="https://t.me/neolinkcom" target="_blank" class="btn-primary"
+                        style="display:inline-block; margin-top:25px; text-decoration:none;">Bizning Ishlarimiz <i
+                            class="fas fa-arrow-right" style="margin-left: 5px;"></i></a>
+                </div>
+                <div class="features-image">
+                    <div class="glass-panel analytics-panel">
+                        <div class="panel-header">
+                            <h4>Statistika</h4>
+                            <div class="badge-small">30 Kunlik</div>
+                        </div>
+                        <div class="stats-grid">
+                            <div class="stat-box">
+                                <span>Ko'rishlar</span>
+                                <strong>12.4K</strong>
+                                <span class="trend positive"><i class="fas fa-arrow-up"></i> 14%</span>
+                            </div>
+                            <div class="stat-box">
+                                <span>O'tishlar</span>
+                                <strong>3.2K</strong>
+                                <span class="trend positive"><i class="fas fa-arrow-up"></i> 8%</span>
+                            </div>
+                        </div>
+                        <div class="chart-mockup">
+                            <div class="bar h-60"></div>
+                            <div class="bar h-80"></div>
+                            <div class="bar h-40"></div>
+                            <div class="bar h-100"></div>
+                            <div class="bar h-70"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Pricing Section -->
+    <section id="pricing" class="pricing reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2>Planlaringizni Tanlang</h2>
+                <p>O'zingizga mos bo'lgan tarifni tanlab, ijodiyatingizni va daromadingizni yangi bosqichga olib
+                    chiqing.</p>
+            </div>
+            <div class="currency-switcher-container">
+                <div class="currency-toggle">
+                    <button class="currency-btn active" data-currency="USD">USD ($)</button>
+                    <button class="currency-btn" data-currency="UZS">UZS (so'm)</button>
+                    <button class="currency-btn" data-currency="RUB">RUB (₽)</button>
+                </div>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Basic Plan -->
+                <div class="price-card">
+                    <div class="benefit-icon"><i class="fas fa-layer-group"></i></div>
+                    <h3>Basic</h3>
+                    <div class="price" data-base-price="29">$29</div>
+                    <ul class="price-features">
+                        <li><i class="fas fa-check text-success"></i> 5 tagacha button</li>
+                        <li><i class="fas fa-check text-success"></i> Oddiy statistika</li>
+                        <li><i class="fas fa-check text-success"></i> Orqa fon sozlamasi</li>
+                        <li><i class="fas fa-check text-success"></i> QR code</li>
+                    </ul>
+                    <button class="btn-pricing btn-basic" onclick="openPlanDetails('basic')">Batafsil</button>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="price-card featured" style="border-color: #0088cc;">
+                    <div class="badge"
+                        style="position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background: #0088cc; padding: 5px 15px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; color: #fff;">
+                        Eng mashhur!</div>
+                    <div class="benefit-icon" style="color: #0088cc;"><i class="fas fa-gem"></i></div>
+                    <h3>Pro</h3>
+                    <div class="price" data-base-price="37">$37</div>
+                    <ul class="price-features">
+                        <li><i class="fas fa-check text-success"></i> Cheksiz link va kartalar</li>
+                        <li><i class="fas fa-check text-success"></i> Kengaytirilgan analitika</li>
+                        <li><i class="fas fa-check text-success"></i> Shaxsiy dizayn</li>
+                        <li><i class="fas fa-check text-success"></i> Video fon va animatsiya</li>
+                        <li><i class="fas fa-check text-success"></i> Share tugmasi</li>
+                        <li><i class="fas fa-check text-success"></i> 1 ta NFC karta</li>
+                        <li><i class="fas fa-check text-success"></i> Dizaynli QR code</li>
+                    </ul>
+                    <button class="btn-pricing btn-pro" onclick="openPlanDetails('pro')">Batafsil</button>
+                </div>
+
+                <!-- Premium Plan -->
+                <div class="price-card" style="border-color: rgba(255, 215, 0, 0.3);">
+                    <div class="benefit-icon" style="color: #ffd700;"><i class="fas fa-crown"></i></div>
+                    <h3>Premium</h3>
+                    <div class="price" data-base-price="42">$42</div>
+                    <ul class="price-features">
+                        <li><i class="fas fa-check text-success"></i> Pro imkoniyatlari</li>
+                        <li><i class="fas fa-check text-success"></i> 24/7 VIP yordam</li>
+                        <li><i class="fas fa-check text-success"></i> 2 ta NFC karta</li>
+                        <li><i class="fas fa-check text-success"></i> Telegram inline button</li>
+                        <li><i class="fas fa-check text-success"></i> API integratsiya</li>
+                    </ul>
+                    <button class="btn-pricing btn-premium" onclick="openPlanDetails('premium')"><i class="fas fa-star"
+                            style="margin-right: 5px;"></i> Batafsil</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plan Details Modal -->
+    <div id="planModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closePlanDetails()">&times;</span>
+            <div id="modalBody">
+                <!-- Content will be injected by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Analytics PIN Modal -->
+    <div id="analyticsPinModal" class="modal analytics-pin-modal">
+        <div class="modal-content pin-modal-content">
+            <span class="close-modal" onclick="closeAnalyticsModals()">&times;</span>
+            <div class="pin-header">
+                <i class="fas fa-lock"></i>
+                <h2>Analitika Tizimi</h2>
+                <p>Ushbu bo'limga kirish uchun maxsus PIN-kodni kiriting.</p>
+            </div>
+            <div class="pin-input-group">
+                <input type="password" id="pinInputText" maxlength="20" placeholder="PIN kodni kiriting..."
+                    onkeydown="if(event.key === 'Enter') checkAnalyticsPin()">
+                <div id="pinErrorMsg" class="pin-error"
+                    style="display:none; color: #ff5252; margin-top: 10px; font-weight: 500;">
+                    Noto'g'ri PIN-kod! Iltimos qayta urinib ko'ring.
+                </div>
+                <button class="btn-primary" style="margin-top:20px; width:100%;"
+                    onclick="checkAnalyticsPin()">Tasdiqlash</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Analytics Dashboard Modal -->
+    <div id="analyticsDashboardModal" class="modal analytics-dashboard-modal">
+        <div class="modal-content dashboard-modal-content wide-modal">
+            <span class="close-modal" onclick="closeAnalyticsModals()">&times;</span>
+            <div class="dashboard-header">
+                <div class="brand-info">
+                    <i class="fas fa-chart-line"></i>
+                    <h2>Statistika Markazi</h2>
+                </div>
+                <div class="stats-overview">
+                    <div class="summary-box">
+                        <span id="totalVisitsCount">0</span>
+                        <p>Jami tashriflar</p>
+                    </div>
+                    <div class="summary-box">
+                        <span id="phoneVisitsCount">0</span>
+                        <p>Telefon orqali</p>
+                    </div>
+                </div>
+            </div>
+            <div class="dashboard-body">
+                <div class="table-container">
+                    <table class="analytics-table">
+                        <thead>
+                            <tr>
+                                <th>Sana / Vaqt</th>
+                                <th>Qurilma</th>
+                                <th>Davomiyligi</th>
+                                <th>Holat</th>
+                            </tr>
+                        </thead>
+                        <tbody id="analyticsTableBody">
+                            <!-- Data will be injected by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="dashboard-footer">
+                <p><i class="fas fa-info-circle"></i> Ma'lumotlar real vaqt rejimida yangilanadi.</p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- 5. Contact & Socials -->
+    <section id="contact" class="steps-section reveal">
+        <div class="container">
+            <div class="section-header">
+                <h2>NeoLinks bilan bog'laning</h2>
+                <p>Savollaringiz bormi? Bizning to'g'ridan-to'g'ri aloqa kanallarimiz orqali bog'laning. Biz yordam
+                    berishga tayyormiz.</p>
+            </div>
+
+            <div class="steps-container contact-container">
+                <a href="https://www.instagram.com/_neolink1?utm_source=qr&igsh=Z3pjenp5bjEwNmlo" target="_blank"
+                    class="step-card social-card hover-ig">
+                    <div class="step-number"><i class="fab fa-instagram"></i></div>
+                    <h3>Instagram</h3>
+                </a>
+                <a href="https://t.me/neolinkcom" target="_blank" class="step-card social-card hover-tg">
+                    <div class="step-number"><i class="fab fa-telegram-plane"></i></div>
+                    <h3>Telegram Channel</h3>
+                </a>
+                <a href="https://t.me/NeolinkBot" target="_blank" class="step-card social-card hover-tg">
+                    <div class="step-number"><i class="fas fa-robot"></i></div>
+                    <h3>Telegram Bot</h3>
+                </a>
+                <a href="https://t.me/Neolinks1" target="_blank" class="step-card social-card hover-tg">
+                    <div class="step-number"><i class="fab fa-telegram"></i></div>
+                    <h3>Telegram Admin</h3>
+                </a>
+                <a href="tel:+998990601771" class="step-card social-card hover-phone">
+                    <div class="step-number"><i class="fas fa-phone fa-flip-horizontal"></i></div>
+                    <h3>Telefon</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-darker reveal">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <img src="logo.png" alt="NeoLinks" class="brand-logo" style="width:120px;"
+                            onerror="this.onerror=null; this.style.display='none'; this.nextElementSibling.style.display='inline';">
+                        <span style="display:none;">Neo<span>Links</span></span>
+                    </a>
+                    <p style="margin-top:20px;">Ijodkorlar va brendlar uchun eng yaxshi link platformasi. Kontentingizni
+                        tartibga soling, auditoriyangizni o'stiring va ijtimoiy tarmoq profilingizni chiroyli taqdim
+                        eting.</p>
+                    <a href="#analytics" class="btn-footer-action" style="margin-top:20px; display:inline-flex;">
+                        <i class="fas fa-chart-line"></i> Analitika
+                    </a>
+                    <div class="social-links" style="margin-top:20px;">
+                        <a href="https://www.instagram.com/_neolink1?utm_source=qr&igsh=Z3pjenp5bjEwNmlo"
+                            target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://t.me/neolinkcom" target="_blank" class="social-link"><i
+                                class="fab fa-telegram-plane"></i></a>
+                        <a href="https://t.me/NeolinkBot" target="_blank" class="social-link"><i
+                                class="fas fa-robot"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Mahsulot</h4>
+                    <ul>
+                        <li><a href="#features">Imkoniyatlar</a></li>
+                        <li><a href="#pricing">Narxlar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Kompaniya</h4>
+                    <ul>
+                        <li><a href="#about">Biz haqimizda</a></li>
+                        <li><a href="#contact">Aloqa</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Huquqiy</h4>
+                    <ul>
+                        <li><a href="#">Maxfiylik siyosati</a></li>
+                        <li><a href="#">Foydalanish shartlari</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NeoLinks. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Share Button -->
+    <button id="floatingShareBtn" class="floating-share-btn" title="Ulashish">
+        <i class="fas fa-share-nodes"></i>
+    </button>
+    <div id="floatingShareFallbackMsg"
+        style="display:none; position:fixed; bottom:100px; right:30px; background:var(--bg-card); color:white; padding:10px 15px; border-radius:8px; z-index:1000; box-shadow:0 5px 15px rgba(0,0,0,0.3); font-size: 0.9rem;">
+        Havola nusxa olindi!
+    </div>
+
+    <script>
+        // Mobile Menu
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const menuIcon = mobileMenuBtn ? mobileMenuBtn.querySelector('i') : null;
+
+        if (mobileMenuBtn && menuOverlay) {
+            mobileMenuBtn.addEventListener('click', () => {
+                menuOverlay.classList.toggle('active');
+                if (menuOverlay.classList.contains('active')) {
+                    menuIcon.classList.remove('fa-bars');
+                    menuIcon.classList.add('fa-times');
+                } else {
+                    menuIcon.classList.remove('fa-times');
+                    menuIcon.classList.add('fa-bars');
+                }
+            });
+
+            // Close menu when a link is clicked
+            const mobileLinks = menuOverlay.querySelectorAll('a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    menuOverlay.classList.remove('active');
+                    if (menuIcon) {
+                        menuIcon.classList.remove('fa-times');
+                        menuIcon.classList.add('fa-bars');
+                    }
+                });
+            });
+        }
+
+        // Web Share API for Floating Button
+        const floatingShareBtn = document.getElementById('floatingShareBtn');
+        const floatingFallbackMsg = document.getElementById('floatingShareFallbackMsg');
+
+        if (floatingShareBtn) {
+            floatingShareBtn.addEventListener('click', async () => {
+                if (navigator.share) {
+                    try {
+                        await navigator.share({
+                            title: 'NeoLinks Website',
+                            text: 'NeoLinks yordamida sahifangizni professional dizayn bilan bezang va auditoriyangizga ishonchli ko‘rinish yarating!',
+                            url: window.location.href,
+                        });
+                        console.log('Successfully shared');
+                    } catch (error) {
+                        console.error('Error sharing:', error);
+                    }
+                } else {
+                    // Fallback: Copy to clipboard
+                    const dummy = document.createElement('input'), text = window.location.href;
+                    document.body.appendChild(dummy);
+                    dummy.value = text;
+                    dummy.select();
+                    document.execCommand('copy');
+                    document.body.removeChild(dummy);
+                    floatingFallbackMsg.style.display = 'block';
+                    setTimeout(() => floatingFallbackMsg.style.display = 'none', 3000);
+                }
+            });
+        }
+
+        // Currency Switcher Logic
+        const currencyBtns = document.querySelectorAll('.currency-btn');
+        const priceElements = document.querySelectorAll('.price[data-base-price]');
+        let currentRates = { USD: 1, UZS: 12500, RUB: 90 }; // Fallback rates
+
+        async function fetchExchangeRates() {
+            try {
+                const res = await fetch('https://api.exchangerate-api.com/v4/latest/USD');
+                const data = await res.json();
+                if (data && data.rates) {
+                    currentRates.UZS = data.rates.UZS || currentRates.UZS;
+                    currentRates.RUB = data.rates.RUB || currentRates.RUB;
+                }
+            } catch (err) {
+                console.warn('Could not fetch exchange rates, using fallback.', err);
+            }
+        }
+
+        async function initCurrency() {
+            await fetchExchangeRates();
+
+            let savedCurrency = localStorage.getItem('selectedCurrency');
+
+            if (!savedCurrency) {
+                try {
+                    const ipRes = await fetch('https://ipapi.co/json/');
+                    const ipData = await ipRes.json();
+                    if (ipData.country === 'UZ' || ipData.country_code === 'UZ') savedCurrency = 'UZS';
+                    else if (ipData.country === 'RU' || ipData.country_code === 'RU') savedCurrency = 'RUB';
+                    else savedCurrency = 'USD';
+                } catch (err) {
+                    savedCurrency = 'USD'; // default
+                }
+            }
+
+            setCurrency(savedCurrency);
+        }
+
+        function setCurrency(targetCurrency) {
+            localStorage.setItem('selectedCurrency', targetCurrency);
+
+            // Update active button
+            currencyBtns.forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.currency === targetCurrency);
+            });
+
+            // Update prices
+            priceElements.forEach(el => {
+                const basePrice = parseFloat(el.dataset.basePrice);
+                let newPrice = basePrice;
+                let symbol = '$';
+
+                if (targetCurrency === 'UZS') {
+                    newPrice = Math.round((basePrice * currentRates.UZS) / 1000) * 1000;
+                    symbol = ' so\'m';
+                } else if (targetCurrency === 'RUB') {
+                    newPrice = Math.round(basePrice * currentRates.RUB);
+                    symbol = '₽';
+                }
+
+                // Add animation
+                el.classList.remove('price-fade');
+                void el.offsetWidth; // trigger reflow
+                el.classList.add('price-fade');
+
+                if (targetCurrency === 'USD') {
+                    el.textContent = '$' + newPrice;
+                } else if (targetCurrency === 'RUB') {
+                    el.textContent = newPrice.toLocaleString('ru-RU') + ' ' + symbol;
+                } else {
+                    el.textContent = newPrice.toLocaleString('ru-RU') + symbol;
+                }
+            });
+        }
+
+        currencyBtns.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                setCurrency(e.target.dataset.currency);
+            });
+        });
+
+        // Start initialization
+        initCurrency();
+
+        // Scroll Observer for Animations
+        const observerOptions = {
+            threshold: 0.15,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('reveal-visible');
+                    // Stop observing once visible if we want one-time animation
+                    // observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+    <!-- Scripts -->
+    <script src="js/analytics.js?v=2"></script>
+    <script src="js/i18n.js?v=2"></script>
+</body>
+
+</html>

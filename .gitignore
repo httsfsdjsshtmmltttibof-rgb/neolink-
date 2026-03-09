@@ -1,0 +1,15 @@
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Backup / Old files
+index (2).html
+i18n.js
+analytics.js
+remove_bg.py
+
+# Assets
+assets/
+node_modules/
+package-lock.json
